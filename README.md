@@ -15,6 +15,10 @@ I'm an AI Engineering undergraduate at Sana'a University, a software engineer at
 - Python data analysis and machine learning prototypes
 - Arabic localization and educational technology
 
+## Portfolio website
+
+[View portfolio source](index.html) — responsive website with an interactive CSS 3D hero. Hosting setup is pending.
+
 ## Selected work
 
 <p align="center"><img src="assets/projects.svg" alt="Featured projects: NeuroTwin, Raed Platform and AI Chronicles" width="100%"></p>
