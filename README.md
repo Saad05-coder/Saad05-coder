@@ -2,6 +2,10 @@
 
 <p align="center"><a href="https://www.linkedin.com/in/saad-al-shargabi-3a0229362/">LinkedIn</a> · <a href="https://github.com/Saad05-coder?tab=repositories">Projects</a> · <a href="credentials.md">Credentials</a></p>
 
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1200&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+AI-powered+solutions;Engineering+mobile+and+backend+systems;Turning+data+into+insight;Leading+Team+Zerox+%7C+SHIRAA+2026" alt="Building AI solutions, mobile and backend systems, data analysis and leading Team Zerox" /></p>
+
+<p align="center"><a href="https://www.linkedin.com/in/saad-al-shargabi-3a0229362/"><img alt="Open to freelance and job opportunities — connect on LinkedIn" src="https://img.shields.io/badge/OPEN_TO_WORK-087F8C?style=for-the-badge&logo=linkedin&logoColor=white"/></a></p>
+
 ## Applied AI. Reliable software. Real-world impact.
 
 I'm an AI Engineering undergraduate at Sana'a University, a software engineer at Raed Educational Platform, and the leader of Team Zerox at SHIRAA 2026. My interests span applied AI, mobile and backend development, data analysis, and reliable infrastructure.
@@ -29,13 +33,45 @@ I'm an AI Engineering undergraduate at Sana'a University, a software engineer at
 
 ### Spotlight / NeuroTwin
 
+[![NeuroTwin computer vision engineering spotlight](assets/neurotwin-spotlight.svg)](https://github.com/Saad05-coder/NeuroTwin_Zerox)
+
 As Team Zerox leader, I work with my team on an experimental motion-analysis prototype for Parkinson's home rehabilitation exercises. The project explores pose estimation, repetition counting, range of motion and session comparisons.
 
 **Prototype report:** 16/16 functional test cases passed on synthetic arm-raise samples; analysis took 2.84–4.49 seconds across 10 reported trials. These are limited engineering tests, not clinical validation. The prototype does not diagnose or prescribe treatment.
 
 [Repository](https://github.com/Saad05-coder/NeuroTwin_Zerox) · [Video demonstration](https://youtu.be/nd5igJU0EKs)
 
-## Technical toolkit
+## Technology arsenal
+
+**Languages & application engineering**
+
+<p><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-9A7600?style=for-the-badge&logo=javascript&logoColor=white" />
+<img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+<img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+<img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" /></p>
+
+**AI, computer vision & data**
+
+<p><img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img alt="Scikit-learn" src="https://img.shields.io/badge/Scikit--learn-C65D09?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img alt="MediaPipe" src="https://img.shields.io/badge/MediaPipe-007F8B?style=for-the-badge&logo=mediapipe&logoColor=white" /></p>
+
+**Infrastructure & databases**
+
+<p><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img alt="Linux" src="https://img.shields.io/badge/Linux-755D00?style=for-the-badge&logo=linux&logoColor=white" />
+<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+<img alt="Git" src="https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white" />
+<img alt="Nginx" src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" /></p>
+
+<details>
+<summary>Complete technical toolkit and learning areas</summary>
+
 
 | Domain | Technologies and learning areas |
 | --- | --- |
@@ -45,6 +81,8 @@ As Team Zerox leader, I work with my team on an experimental motion-analysis pro
 | Data storage | PostgreSQL, SQL |
 | Infrastructure | Linux, Docker, Git, Nginx, VPS deployment, computer networks, Netlify |
 | Currently exploring | AI agents, intelligent automation, deep learning and computer architecture |
+
+</details>
 
 ## Achievements
 
