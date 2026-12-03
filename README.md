@@ -8,14 +8,15 @@
 
 ## Applied AI. Reliable software. Real-world impact.
 
-I'm an AI Engineering undergraduate at Sana'a University, a software engineer at Raed Educational Platform, and the leader of Team Zerox at SHIRAA 2026. My interests span applied AI, mobile and backend development, data analysis, and reliable infrastructure.
+I'm a software engineer and AI Engineering undergraduate at Sana'a University. I built the Raed educational application end to end — Flutter frontend, backend, dataset and server infrastructure — and now operate its server and lead its four-person development team. I also lead the five-person Team Zerox at SHIRAA 2026.
 
 **Open to freelance projects, internships, software engineering opportunities and technical collaborations.**
 
 ### How I can help
 
 - AI integration, automation and proof-of-concept development
-- Cross-platform mobile applications and backend APIs
+- End-to-end Flutter applications, backend APIs and deployment
+- Business websites and ongoing server maintenance
 - Python data analysis and machine learning prototypes
 - Arabic localization and educational technology
 
@@ -35,11 +36,22 @@ I'm an AI Engineering undergraduate at Sana'a University, a software engineer at
 
 [![NeuroTwin computer vision engineering spotlight](assets/neurotwin-spotlight.svg)](https://github.com/Saad05-coder/NeuroTwin_Zerox)
 
-As Team Zerox leader, I work with my team on an experimental motion-analysis prototype for Parkinson's home rehabilitation exercises. The project explores pose estimation, repetition counting, range of motion and session comparisons.
+As leader of the five-person Team Zerox, I work with my team on an experimental motion-analysis prototype for Parkinson's home rehabilitation exercises. The project explores pose estimation, repetition counting, range of motion and session comparisons.
 
 **Prototype report:** 16/16 functional test cases passed on synthetic arm-raise samples; analysis took 2.84–4.49 seconds across 10 reported trials. These are limited engineering tests, not clinical validation. The prototype does not diagnose or prescribe treatment.
 
 [Repository](https://github.com/Saad05-coder/NeuroTwin_Zerox) · [Video demonstration](https://youtu.be/nd5igJU0EKs)
+
+## Engineering experience / Raed
+
+**End-to-end application development · Four-person development team lead**
+
+- Built the Flutter application, backend and supporting dataset.
+- Set up server infrastructure and continue to operate the server.
+- Lead ongoing application development with a four-person team.
+- Google Play distribution (release status and store link to be confirmed).
+
+[Public architecture case study](https://github.com/Saad05-coder/raed-platform-architecture)
 
 ## Technology arsenal
 
@@ -80,7 +92,7 @@ As Team Zerox leader, I work with my team on an experimental motion-analysis pro
 | Applications & APIs | Flutter, Node.js, FastAPI |
 | Data storage | PostgreSQL, SQL |
 | Infrastructure | Linux, Docker, Git, Nginx, VPS deployment, computer networks, Netlify |
-| Currently exploring | AI agents, intelligent automation, deep learning and computer architecture |
+| Currently exploring | PHP application development, AI agents, intelligent automation, deep learning and computer architecture |
 
 </details>
 
