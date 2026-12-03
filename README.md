@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://www.linkedin.com/in/saad-al-shargabi-3a0229362/">LinkedIn</a> · <a href="https://github.com/Saad05-coder?tab=repositories">Projects</a> · <a href="credentials.md">Credentials</a></p>
 
-## Building software that solves real problems
+## Applied AI. Reliable software. Real-world impact.
 
 I'm an AI Engineering undergraduate at Sana'a University, a software engineer at Raed Educational Platform, and the leader of Team Zerox at SHIRAA 2026. My interests span applied AI, mobile and backend development, data analysis, and reliable infrastructure.
 
@@ -14,10 +14,6 @@ I'm an AI Engineering undergraduate at Sana'a University, a software engineer at
 - Cross-platform mobile applications and backend APIs
 - Python data analysis and machine learning prototypes
 - Arabic localization and educational technology
-
-## Portfolio website
-
-[View portfolio source](index.html) — responsive website with an interactive CSS 3D hero. Hosting setup is pending.
 
 ## Selected work
 
@@ -60,12 +56,17 @@ As Team Zerox leader, I work with my team on an experimental motion-analysis pro
 
 [View credential titles and verification details](credentials.md)
 
-## Public coding activity
+<details>
+<summary>Public coding activity &amp; automation</summary>
 
-<p align="center"><img src="assets/public-skyline.svg" alt="Recent public GitHub push activity skyline" width="100%"></p>
+![Recent public push activity](assets/public-skyline.svg)
 
-Updated weekly from public push events only; not a complete contribution count. [Refresh workflow](https://github.com/Saad05-coder/Saad05-coder/actions/workflows/public-skyline.yml).
+Limited to observed public push events; not a complete contribution count. [Refresh workflow](https://github.com/Saad05-coder/Saad05-coder/actions/workflows/public-skyline.yml).
+
+</details>
+
+[Portfolio website source](index.html) — hosting not yet confirmed.
 
 ## Let's build something useful
 
-For project inquiries, collaborations and job opportunities, [connect with me on LinkedIn](https://www.linkedin.com/in/saad-al-shargabi-3a0229362/).
+Have a project in mind? For freelance work, collaborations and job opportunities, [connect with me on LinkedIn](https://www.linkedin.com/in/saad-al-shargabi-3a0229362/).
