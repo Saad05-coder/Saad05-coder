@@ -1,0 +1,27 @@
+name: Refresh public coding skyline
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 5 * * 1'
+permissions:
+  contents: write
+concurrency:
+  group: public-skyline
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render public activity
+        run: python3 scripts/public_skyline.py
+      - name: Commit only generated graphic
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/public-skyline.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh public coding skyline"
+            git push
+          fi

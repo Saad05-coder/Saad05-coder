@@ -17,6 +17,8 @@ I'm an AI Engineering undergraduate at Sana'a University, a software engineer at
 
 ## Selected work
 
+<p align="center"><img src="assets/projects.svg" alt="Featured projects: NeuroTwin, Raed Platform and AI Chronicles" width="100%"></p>
+
 | Project | Focus |
 | --- | --- |
 | [NeuroTwin — Team Zerox](https://github.com/Saad05-coder/NeuroTwin_Zerox) | Computer vision for experimental home rehabilitation support |
@@ -53,6 +55,12 @@ As Team Zerox leader, I work with my team on an experimental motion-analysis pro
 - **English:** Advanced Diploma (C1) & TESOL, as listed in my professional profile.
 
 [View credential titles and verification details](credentials.md)
+
+## Public coding activity
+
+<p align="center"><img src="assets/public-skyline.svg" alt="Recent public GitHub push activity skyline" width="100%"></p>
+
+Updated weekly from public push events only; not a complete contribution count. [Refresh workflow](https://github.com/Saad05-coder/Saad05-coder/actions/workflows/public-skyline.yml).
 
 ## Let's build something useful
 
