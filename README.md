@@ -1,75 +1,59 @@
-<h1 align="center">Hi there, I'm Saad! 👋</h1>
-<h3 align="center">AI Undergrad | Full-Stack Developer | Machine Learning Enthusiast</h3>
+<p align="center"><img src="assets/hero.svg" alt="Saad Al-Shargabi — Engineering intelligence. Building impact." width="100%"></p>
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+Intelligent+Medical+Digital+Twins;Scaling+the+Al-Raed+Educational+Platform;Kaggle+Competitor+%7C+Code+Forker;AI+Student+at+Sana'a+University" alt="Typing SVG" />
-  </a>
-</p>
+<p align="center"><a href="https://www.linkedin.com/in/saad-al-shargabi-3a0229362/">LinkedIn</a> · <a href="https://github.com/Saad05-coder?tab=repositories">Projects</a> · <a href="credentials.md">Credentials</a></p>
 
----
+## Building software that solves real problems
 
-### 👨‍💻 About Me
+I'm an AI Engineering undergraduate at Sana'a University, a software engineer at Raed Educational Platform, and the leader of Team Zerox at SHIRAA 2026. My interests span applied AI, mobile and backend development, data analysis, and reliable infrastructure.
 
-As a second-year Artificial Intelligence student at Sana'a University, I bridge the gap between complex AI algorithms and real-world applications. From engineering predictive machine learning models to crafting cross-platform mobile applications and deploying robust cloud infrastructure, I am passionate about building technology that scales. 
+**Open to freelance projects, internships, software engineering opportunities and technical collaborations.**
 
-- 🔭 **I’m currently working on:** A public **Medical Digital Twin** project leveraging ML to predict long-term health outcomes based on medical data and lifestyle. I am also developing and scaling the mobile apps and server infrastructure for the **Al-Raed** educational platform (`raed-yemen.com`).
-- 🌱 **I’m currently learning:** Advanced Machine Learning, AI algorithms, and Computer Architecture.
-- 👯 **I’m looking to collaborate on:** Open-source AI projects and innovative mobile applications.
-- 💬 **Ask me about:** Prompt engineering (LLMs/GroqCloud), server deployment (Linux/Contabo VPS), Arabic localization, and integrating AI APIs.
-- ⚡ **Fun fact:** I love diving into Kaggle data science competitions (proud Code Forker!) and translating complex tech concepts into production-ready software.
+### How I can help
 
----
+- AI integration, automation and proof-of-concept development
+- Cross-platform mobile applications and backend APIs
+- Python data analysis and machine learning prototypes
+- Arabic localization and educational technology
 
-### 🛠️ Tech Stack & Tools
+## Selected work
 
-**Languages**
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Assembly-000000?style=for-the-badge&logo=assemblyscript&logoColor=white" alt="Assembly" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-</p>
+| Project | Focus |
+| --- | --- |
+| [NeuroTwin — Team Zerox](https://github.com/Saad05-coder/NeuroTwin_Zerox) | Computer vision for experimental home rehabilitation support |
+| [Raed Platform Architecture](https://github.com/Saad05-coder/raed-platform-architecture) | Educational platform architecture, mobile development and infrastructure |
+| [Medical Digital Twin](https://github.com/Saad05-coder/Medical-Digital-Twin) | Exploration of AI applications in healthcare |
+| [AI Chronicles](https://github.com/Saad05-coder/AI-Chronicles) | Educational website about AI history, applications and ethics |
+| [School Management System](https://github.com/Saad05-coder/SchoolManagementSystem.) | Application development |
 
-**Frameworks & Libraries**
-<p align="left">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node-dot-js&logoColor=white" alt="Node.js" />
-</p>
+### Spotlight / NeuroTwin
 
-**AI & Data Science**
-<p align="left">
-  <img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Machine Learning" />
-  <img src="https://img.shields.io/badge/Deep%20Learning-E34F26?style=for-the-badge&logo=tensorflow&logoColor=white" alt="Deep Learning" />
-  <img src="https://img.shields.io/badge/LLMs%20%26%20Prompt%20Engineering-000000?style=for-the-badge&logo=openai&logoColor=white" alt="LLMs" />
-  <img src="https://img.shields.io/badge/GroqCloud-F37021?style=for-the-badge&logoColor=white" alt="GroqCloud" />
-</p>
+As Team Zerox leader, I work with my team on an experimental motion-analysis prototype for Parkinson's home rehabilitation exercises. The project explores pose estimation, repetition counting, range of motion and session comparisons.
 
-**Databases**
-<p align="left">
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-</p>
+**Prototype report:** 16/16 functional test cases passed on synthetic arm-raise samples; analysis took 2.84–4.49 seconds across 10 reported trials. These are limited engineering tests, not clinical validation. The prototype does not diagnose or prescribe treatment.
 
-**Cloud & DevOps**
-<p align="left">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
-  <img src="https://img.shields.io/badge/Contabo%20VPS-00479A?style=for-the-badge&logoColor=white" alt="Contabo VPS" />
-</p>
+[Repository](https://github.com/Saad05-coder/NeuroTwin_Zerox) · [Video demonstration](https://youtu.be/nd5igJU0EKs)
 
----
+## Technical toolkit
 
-### 📊 GitHub Activity
+| Domain | Technologies and learning areas |
+| --- | --- |
+| Languages | Python, PHP, JavaScript, Dart, C++, HTML, CSS, Assembly |
+| AI & data | Pandas, NumPy, scikit-learn, MediaPipe Pose, machine learning, LLM APIs, prompt engineering |
+| Applications & APIs | Flutter, Node.js, FastAPI |
+| Data storage | PostgreSQL, SQL |
+| Infrastructure | Linux, Docker, Git, Nginx, VPS deployment, computer networks, Netlify |
+| Currently exploring | AI agents, intelligent automation, deep learning and computer architecture |
 
-<p align="center">
-  <a href="https://github.com/Saad05-coder">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Saad05-coder&theme=tokyonight&hide_border=true&background=0D1117" alt="Saad's GitHub Streak" />
-  </a>
-</p>
+## Achievements
 
+<p align="center"><img src="assets/shiraa.svg" alt="SHIRAA 2026: nine qualifying workshops completed and nine assessments passed" width="100%"></p>
+
+- **SHIRAA 2026:** Team Zerox leader; nine qualifying workshops completed and assessments passed.
+- **Yemen AI Summit 2026:** Certificate of participation, July 2026.
+- **English:** Advanced Diploma (C1) & TESOL, as listed in my professional profile.
+
+[View credential titles and verification details](credentials.md)
+
+## Let's build something useful
+
+For project inquiries, collaborations and job opportunities, [connect with me on LinkedIn](https://www.linkedin.com/in/saad-al-shargabi-3a0229362/).
