@@ -1,6 +1,11 @@
 name: Refresh public coding skyline
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/public_skyline.py'
+      - '.github/workflows/public-skyline.yml'
   schedule:
     - cron: '23 5 * * 1'
 permissions:
